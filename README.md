@@ -1,5 +1,12 @@
 # context-skill-builder
 
+> **This repo has moved.** The plugin now lives in [`plugins/context-skill-builder/`](https://github.com/blixxurd/fidget-plugins/tree/main/plugins/context-skill-builder) of [blixxurd/fidget-plugins](https://github.com/blixxurd/fidget-plugins), with its full history, and this repo is archived. Install it from fidget.io:
+>
+> ```
+> /plugin marketplace add https://fidget.io/marketplace.json
+> /plugin install context-skill-builder@fidget
+> ```
+
 A Claude Code plugin that **researches a topic, fact-checks every claim, and packages the
 survivors as a context skill**: a cited, LLM-navigable reference repo that itself ships as a
 Claude Code plugin and routes Claude to the one relevant, sourced section on demand (never
